@@ -237,7 +237,7 @@ AutoCoach is in active development as a personal project. It is not open source 
 
 ## Author
 
-Built by [Charlie Anderson](https://github.com/charlieanderson)
+Built by [Charlie Anderson](https://github.com/charliethedp)
 
 ---
 
